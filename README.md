@@ -1,8 +1,8 @@
-# Rohman - RohisManager
+# Rohman - RohisManager 
 
 ## Deskripsi
 
-Proyek ini adalah sistem manajemen untuk ekstrakulikuler Rohis (Rohani Islam) SMKN 46 yang dinamakan "Rohman".
+Proyek ini adalah sistem manajemen untuk ekstrakulikuler Rohis (Rohani Islam) SMKN 46 Jakarta yang dinamakan "Rohman".
 
 ---
 
@@ -25,10 +25,6 @@ Proyek ini adalah sistem manajemen untuk ekstrakulikuler Rohis (Rohani Islam) SM
 ---
 
 ![Dokumentasi](img/Dokumentasi.png)
-
----
-
-![AbsensiKegiatan](img/AbsensiKegiatan.png)
 
 ---
 
