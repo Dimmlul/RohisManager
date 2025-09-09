@@ -38,8 +38,8 @@ $redirect_to = $this->redirect_to;
                                         </div>
                                         <div class="col-sm-8">
                                             <div class="">
-                                                <select required=""  id="ctrl-nama_barang" name="nama_barang"  placeholder="Select a value ..."    class="custom-select"  data-url="api/json/inventaris_nama_barang_value_exist/" data-loading-msg="Checking availability ..." data-available-msg="Available" data-unavailable-msg="Not available">
-                                                    <option value="">Select a value ...</option>
+                                                <select required=""  id="ctrl-nama_barang" name="nama_barang"  placeholder="Pilih Nama Barang"    class="custom-select"  data-url="api/json/inventaris_nama_barang_value_exist/" data-loading-msg="Checking availability ..." data-available-msg="Available" data-unavailable-msg="Not available">
+                                                    <option value="">Pilih Nama Barang</option>
                                                     <?php 
                                                     $nama_barang_options = $comp_model -> inventaris_nama_barang_option_list();
                                                     if(!empty($nama_barang_options)){
@@ -68,11 +68,12 @@ $redirect_to = $this->redirect_to;
                                         </div>
                                         <div class="col-sm-8">
                                             <div class="input-group">
-                                                <input id="ctrl-jumlah_barang"  value="<?php  echo $this->set_field_value('jumlah_barang',"0"); ?>" type="number" placeholder="Enter Jumlah Barang" min="0" step="1"  required="" name="jumlah_barang"  class="form-control " />
+                                                <input id="ctrl-jumlah_barang"  value="<?php  echo $this->set_field_value('jumlah_barang',"1"); ?>" type="number" placeholder="Masukan Jumlah Barang" min="0" step="1"  required="" name="jumlah_barang"  class="form-control " />
                                                     <div class="input-group-append">
                                                         <span class="input-group-text"><i class="fa fa-sort-numeric-asc "></i></span>
                                                     </div>
                                                 </div>
+                                                <small class="form-text">Masukan Angka</small>
                                             </div>
                                         </div>
                                     </div>
@@ -83,8 +84,8 @@ $redirect_to = $this->redirect_to;
                                             </div>
                                             <div class="col-sm-8">
                                                 <div class="">
-                                                    <select required=""  id="ctrl-status_barang" name="status_barang"  placeholder="Select a value ..."    class="custom-select" >
-                                                        <option value="">Select a value ...</option>
+                                                    <select required=""  id="ctrl-status_barang" name="status_barang"  placeholder="Pilih"    class="custom-select" >
+                                                        <option value="">Pilih</option>
                                                         <?php
                                                         $status_barang_options = Menu :: $status_barang;
                                                         if(!empty($status_barang_options)){
@@ -102,6 +103,7 @@ $redirect_to = $this->redirect_to;
                                                         ?>
                                                     </select>
                                                 </div>
+                                                <small class="form-text">Pilih Kondisi Barang</small>
                                             </div>
                                         </div>
                                     </div>

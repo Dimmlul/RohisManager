@@ -24,8 +24,7 @@
 			Html ::  page_css('blueimp-gallery.css');
 		?>
 				<?php 
-			Html ::  page_css('bootstrap-default.css');
-			Html ::  page_css('bootstrap-theme-minco.css');
+			Html ::  page_css('bootstrap-theme-pulse-darkblue.css');
 			Html ::  page_css('custom-style.css');
 		?>
 		<?php

@@ -182,7 +182,7 @@ class UserController extends SecureController{
 			$tablename = $this->tablename;
 			$request = $this->request;
 			//fillable fields
-			$fields = $this->fields = array("username","email","password","photo","account_status","role","jabatan");
+			$fields = $this->fields = array("username","email","password","photo","role","jabatan");
 			$postdata = $this->format_request_data($formdata);
 			$cpassword = $postdata['confirm_password'];
 			$password = $postdata['password'];
@@ -200,7 +200,6 @@ class UserController extends SecureController{
 				'username' => 'sanitize_string',
 				'email' => 'sanitize_string',
 				'photo' => 'sanitize_string',
-				'account_status' => 'sanitize_string',
 				'role' => 'sanitize_string',
 				'jabatan' => 'sanitize_string',
 			);

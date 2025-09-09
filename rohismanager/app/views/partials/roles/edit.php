@@ -41,7 +41,7 @@ $redirect_to = $this->redirect_to;
                                         </div>
                                         <div class="col-sm-8">
                                             <div class="">
-                                                <input id="ctrl-role"  value="<?php  echo $data['role']; ?>" type="text" placeholder="Enter Role"  required="" name="role"  class="form-control " />
+                                                <input id="ctrl-role"  value="<?php  echo $data['role']; ?>" type="text" placeholder="Masukan Role"  required="" name="role"  class="form-control " />
                                                 </div>
                                             </div>
                                         </div>

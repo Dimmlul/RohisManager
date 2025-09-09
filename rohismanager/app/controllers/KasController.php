@@ -211,7 +211,7 @@ class KasController extends SecureController{
 				}
 			}
 		}
-		$page_title = $this->view->page_title = "Add New Kas";
+		$page_title = $this->view->page_title = "Tambah Kas";
 		$this->render_view("kas/add.php");
 	}
 	/**

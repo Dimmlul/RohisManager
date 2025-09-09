@@ -38,7 +38,7 @@ $counter++;
                 data-pk="<?php echo $data['role_id'] ?>" 
                 data-url="<?php print_link("roles/editfield/" . urlencode($data['role_id'])); ?>" 
                 data-name="role" 
-                data-title="Enter Role" 
+                data-title="Masukan Role" 
                 data-placement="left" 
                 data-toggle="click" 
                 data-type="text" 

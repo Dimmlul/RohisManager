@@ -34,12 +34,6 @@ class Menu{
 		),
 		
 		array(
-			'path' => 'absensi_kegiatan', 
-			'label' => 'Absensi Kegiatan', 
-			'icon' => '<i class="fa fa-check-square-o "></i>'
-		),
-		
-		array(
 			'path' => 'kas', 
 			'label' => 'Kas', 
 			'icon' => '<i class="fa fa-money "></i>'
@@ -72,8 +66,14 @@ class Menu{
 		),
 		
 		array(
-			'path' => 'app_logs', 
-			'label' => 'App Logs', 
+			'path' => 'jabatan', 
+			'label' => 'Jabatan', 
+			'icon' => '<i class="fa fa-user-secret "></i>'
+		),
+		
+		array(
+			'path' => 'roles', 
+			'label' => 'Roles', 
 			'icon' => '<i class="fa fa-align-justify "></i>'
 		),
 		
@@ -84,28 +84,14 @@ class Menu{
 		),
 		
 		array(
-			'path' => 'roles', 
-			'label' => 'Roles', 
+			'path' => 'app_logs', 
+			'label' => 'App Logs', 
 			'icon' => '<i class="fa fa-align-justify "></i>'
 		)
 	);
 		
 	
 	
-			public static $status = array(
-		array(
-			"value" => "Hadir", 
-			"label" => "Hadir", 
-		),
-		array(
-			"value" => "Izin", 
-			"label" => "Izin", 
-		),
-		array(
-			"value" => "Sakit", 
-			"label" => "Sakit", 
-		),);
-		
 			public static $status_barang = array(
 		array(
 			"value" => "Baik", 
@@ -154,20 +140,6 @@ class Menu{
 		array(
 			"value" => "Bakti Sosial", 
 			"label" => "Bakti Sosial", 
-		),);
-		
-			public static $account_status = array(
-		array(
-			"value" => "Active", 
-			"label" => "Active", 
-		),
-		array(
-			"value" => "Pending", 
-			"label" => "Pending", 
-		),
-		array(
-			"value" => "Blocked", 
-			"label" => "Blocked", 
 		),);
 		
 			public static $role = array(

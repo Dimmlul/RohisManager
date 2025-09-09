@@ -38,7 +38,7 @@ $counter++;
                 data-pk="<?php echo $data['id_user'] ?>" 
                 data-url="<?php print_link("user/editfield/" . urlencode($data['id_user'])); ?>" 
                 data-name="username" 
-                data-title="Enter Username" 
+                data-title="Tulis Username" 
                 data-placement="left" 
                 data-toggle="click" 
                 data-type="text" 

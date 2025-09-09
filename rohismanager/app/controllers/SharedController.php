@@ -7,18 +7,6 @@
 class SharedController extends BaseController{
 	
 	/**
-     * absensi_kegiatan_nama_kegiatan_option_list Model Action
-     * @return array
-     */
-	function absensi_kegiatan_nama_kegiatan_option_list(){
-		$db = $this->GetModel();
-		$sqltext = "SELECT  DISTINCT nama_kegiatan AS value,nama_kegiatan AS label FROM kegiatan ORDER BY nama_kegiatan";
-		$queryparams = null;
-		$arr = $db->rawQuery($sqltext, $queryparams);
-		return $arr;
-	}
-
-	/**
      * inventaris_nama_barang_option_list Model Action
      * @return array
      */

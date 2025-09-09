@@ -50,7 +50,7 @@ $redirect_to = $this->redirect_to;
                                             </div>
                                             <div class="col-sm-8">
                                                 <div class="">
-                                                    <input id="ctrl-judul_pengumuman"  value="<?php  echo $this->set_field_value('judul_pengumuman',""); ?>" type="text" placeholder="Enter Judul Pengumuman"  required="" name="judul_pengumuman"  class="form-control " />
+                                                    <input id="ctrl-judul_pengumuman"  value="<?php  echo $this->set_field_value('judul_pengumuman',""); ?>" type="text" placeholder="Masukan Judul Pengumuman"  required="" name="judul_pengumuman"  class="form-control " />
                                                     </div>
                                                 </div>
                                             </div>
@@ -62,7 +62,7 @@ $redirect_to = $this->redirect_to;
                                                 </div>
                                                 <div class="col-sm-8">
                                                     <div class="">
-                                                        <textarea placeholder="Enter Isi Pengumuman" id="ctrl-isi_pengumuman"  required="" rows="5" name="isi_pengumuman" class=" form-control"><?php  echo $this->set_field_value('isi_pengumuman',""); ?></textarea>
+                                                        <textarea placeholder="Masukan Isi Pengumuman" id="ctrl-isi_pengumuman"  required="" rows="5" name="isi_pengumuman" class=" form-control"><?php  echo $this->set_field_value('isi_pengumuman',""); ?></textarea>
                                                         <!--<div class="invalid-feedback animated bounceIn text-center">Please enter text</div>-->
                                                     </div>
                                                 </div>
@@ -75,8 +75,8 @@ $redirect_to = $this->redirect_to;
                                                 </div>
                                                 <div class="col-sm-8">
                                                     <div class="">
-                                                        <select  id="ctrl-nama_kegiatan" name="nama_kegiatan"  placeholder="Select a value ..."    class="custom-select" >
-                                                            <option value="">Select a value ...</option>
+                                                        <select  id="ctrl-nama_kegiatan" name="nama_kegiatan"  placeholder="Pilih Kegiatan"    class="custom-select" >
+                                                            <option value="">Pilih Kegiatan</option>
                                                             <?php 
                                                             $nama_kegiatan_options = $comp_model -> pengumuman_nama_kegiatan_option_list();
                                                             if(!empty($nama_kegiatan_options)){
@@ -104,7 +104,7 @@ $redirect_to = $this->redirect_to;
                                                 </div>
                                                 <div class="col-sm-8">
                                                     <div class="input-group">
-                                                        <input id="ctrl-tanggal_pengumuman" class="form-control datepicker  datepicker"  required="" value="<?php  echo $this->set_field_value('tanggal_pengumuman',date_now()); ?>" type="datetime" name="tanggal_pengumuman" placeholder="Enter Tanggal Pengumuman" data-enable-time="false" data-min-date="" data-max-date="" data-date-format="Y-m-d" data-alt-format="Y-m-d" data-inline="false" data-no-calendar="false" data-mode="single" />
+                                                        <input id="ctrl-tanggal_pengumuman" class="form-control datepicker  datepicker"  required="" value="<?php  echo $this->set_field_value('tanggal_pengumuman',date_now()); ?>" type="datetime" name="tanggal_pengumuman" placeholder="Masukan Tanggal Pengumuman" data-enable-time="false" data-min-date="" data-max-date="" data-date-format="Y-m-d" data-alt-format="Y-m-d" data-inline="false" data-no-calendar="false" data-mode="single" />
                                                             <div class="input-group-append">
                                                                 <span class="input-group-text"><i class="fa fa-calendar"></i></span>
                                                             </div>

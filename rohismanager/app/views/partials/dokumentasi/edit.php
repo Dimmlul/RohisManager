@@ -37,12 +37,12 @@ $redirect_to = $this->redirect_to;
                                 <div class="form-group ">
                                     <div class="row">
                                         <div class="col-sm-4">
-                                            <label class="control-label" for="nama_kegiatan">Nama Kegiatan <span class="text-danger">*</span></label>
+                                            <label class="control-label" for="nama_kegiatan">Kegiatan <span class="text-danger">*</span></label>
                                         </div>
                                         <div class="col-sm-8">
                                             <div class="">
-                                                <select required=""  id="ctrl-nama_kegiatan" name="nama_kegiatan"  placeholder="Select a value ..."    class="custom-select"  data-url="api/json/dokumentasi_nama_kegiatan_value_exist/" data-loading-msg="Checking availability ..." data-available-msg="Available" data-unavailable-msg="Not available">
-                                                    <option value="">Select a value ...</option>
+                                                <select required=""  id="ctrl-nama_kegiatan" name="nama_kegiatan"  placeholder="Pilih Kegiatan"    class="custom-select"  data-url="api/json/dokumentasi_nama_kegiatan_value_exist/" data-loading-msg="Checking availability ..." data-available-msg="Available" data-unavailable-msg="Not available">
+                                                    <option value="">Pilih Kegiatan</option>
                                                     <?php
                                                     $rec = $data['nama_kegiatan'];
                                                     $nama_kegiatan_options = $comp_model -> dokumentasi_nama_kegiatan_option_list();
@@ -72,7 +72,7 @@ $redirect_to = $this->redirect_to;
                                         </div>
                                         <div class="col-sm-8">
                                             <div class="">
-                                                <div class="dropzone required" input="#ctrl-foto" fieldname="foto"  resizequality="1" resizemethod="contain" data-multiple="true" dropmsg="Pilih dan Upload Foto" resizewidth="100000" resizeheight="100000"  btntext="Browse" extensions=".jpg,.png,.gif,.jpeg" filesize="10240" maximum="500">
+                                                <div class="dropzone required" input="#ctrl-foto" fieldname="foto"  resizequality="0.4" resizemethod="contain" data-multiple="true" dropmsg="Pilih dan Upload Foto" resizewidth="100000" resizeheight="100000"  btntext="Browse" extensions=".jpg,.png,.gif,.jpeg" filesize="10240" maximum="500">
                                                     <input name="foto" id="ctrl-foto" required="" class="dropzone-input form-control" value="<?php  echo $data['foto']; ?>" type="text"  />
                                                         <!--<div class="invalid-feedback animated bounceIn text-center">Please a choose file</div>-->
                                                         <div class="dz-file-limit animated bounceIn text-center text-danger"></div>
@@ -89,7 +89,7 @@ $redirect_to = $this->redirect_to;
                                             </div>
                                             <div class="col-sm-8">
                                                 <div class="">
-                                                    <textarea placeholder="Enter Deskripsi Dokumen" id="ctrl-deskripsi_dokumen"  rows="5" name="deskripsi_dokumen" class=" form-control"><?php  echo $data['deskripsi_dokumen']; ?></textarea>
+                                                    <textarea placeholder="Masukan Deskripsi " id="ctrl-deskripsi_dokumen"  rows="5" name="deskripsi_dokumen" class=" form-control"><?php  echo $data['deskripsi_dokumen']; ?></textarea>
                                                     <!--<div class="invalid-feedback animated bounceIn text-center">Please enter text</div>-->
                                                 </div>
                                             </div>

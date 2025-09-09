@@ -103,7 +103,7 @@ class IndexController extends BaseController{
 			$request = $this->request;
 			$db = $this->GetModel();
 			$tablename = $this->tablename;
-			$fields = $this->fields = array("username","email","password","photo","account_status"); //registration fields
+			$fields = $this->fields = array("username","email","password","photo"); //registration fields
 			$postdata = $this->format_request_data($formdata);
 			$cpassword = $postdata['confirm_password'];
 			$password = $postdata['password'];
@@ -125,7 +125,6 @@ class IndexController extends BaseController{
 			$password_text = $modeldata['password'];
 			//update modeldata with the password hash
 			$modeldata['password'] = $this->modeldata['password'] = password_hash($password_text , PASSWORD_DEFAULT);
-			$modeldata['account_status'] = "Pending";
 			//Check if Duplicate Record Already Exit In The Database
 			$db->where("username", $modeldata['username']);
 			if($db->has($tablename)){

@@ -143,7 +143,6 @@ $show_pagination = $this->show_pagination;
                                                 </th>
                                                 <?php } ?>
                                                 <th class="td-sno">#</th>
-                                                <th  class="td-log_id"> Log Id</th>
                                                 <th  class="td-Timestamp"> Timestamp</th>
                                                 <th  class="td-Action"> Action</th>
                                                 <th  class="td-TableName"> Tablename</th>
@@ -152,9 +151,6 @@ $show_pagination = $this->show_pagination;
                                                 <th  class="td-UserID"> Userid</th>
                                                 <th  class="td-ServerIP"> Serverip</th>
                                                 <th  class="td-RequestUrl"> Requesturl</th>
-                                                <th  class="td-RequestData"> Requestdata</th>
-                                                <th  class="td-RequestCompleted"> Requestcompleted</th>
-                                                <th  class="td-RequestMsg"> Requestmsg</th>
                                                 <th class="td-btn"></th>
                                             </tr>
                                         </thead>
@@ -179,7 +175,6 @@ $show_pagination = $this->show_pagination;
                                                     </th>
                                                     <?php } ?>
                                                     <th class="td-sno"><?php echo $counter; ?></th>
-                                                    <td class="td-log_id"><a href="<?php print_link("app_logs/view/$data[log_id]") ?>"><?php echo $data['log_id']; ?></a></td>
                                                     <td class="td-Timestamp">
                                                         <span <?php if($can_edit){ ?> data-value="<?php echo $data['Timestamp']; ?>" 
                                                             data-pk="<?php echo $data['log_id'] ?>" 
@@ -297,49 +292,6 @@ $show_pagination = $this->show_pagination;
                                                             data-showbuttons="left" 
                                                             class="is-editable" <?php } ?>>
                                                             <?php echo $data['RequestUrl']; ?> 
-                                                        </span>
-                                                    </td>
-                                                    <td class="td-RequestData">
-                                                        <span <?php if($can_edit){ ?> data-pk="<?php echo $data['log_id'] ?>" 
-                                                            data-url="<?php print_link("app_logs/editfield/" . urlencode($data['log_id'])); ?>" 
-                                                            data-name="RequestData" 
-                                                            data-title="Enter Requestdata" 
-                                                            data-placement="left" 
-                                                            data-toggle="click" 
-                                                            data-type="textarea" 
-                                                            data-mode="popover" 
-                                                            data-showbuttons="left" 
-                                                            class="is-editable" <?php } ?>>
-                                                            <?php echo $data['RequestData']; ?> 
-                                                        </span>
-                                                    </td>
-                                                    <td class="td-RequestCompleted">
-                                                        <span <?php if($can_edit){ ?> data-value="<?php echo $data['RequestCompleted']; ?>" 
-                                                            data-pk="<?php echo $data['log_id'] ?>" 
-                                                            data-url="<?php print_link("app_logs/editfield/" . urlencode($data['log_id'])); ?>" 
-                                                            data-name="RequestCompleted" 
-                                                            data-title="Enter Requestcompleted" 
-                                                            data-placement="left" 
-                                                            data-toggle="click" 
-                                                            data-type="text" 
-                                                            data-mode="popover" 
-                                                            data-showbuttons="left" 
-                                                            class="is-editable" <?php } ?>>
-                                                            <?php echo $data['RequestCompleted']; ?> 
-                                                        </span>
-                                                    </td>
-                                                    <td class="td-RequestMsg">
-                                                        <span <?php if($can_edit){ ?> data-pk="<?php echo $data['log_id'] ?>" 
-                                                            data-url="<?php print_link("app_logs/editfield/" . urlencode($data['log_id'])); ?>" 
-                                                            data-name="RequestMsg" 
-                                                            data-title="Enter Requestmsg" 
-                                                            data-placement="left" 
-                                                            data-toggle="click" 
-                                                            data-type="textarea" 
-                                                            data-mode="popover" 
-                                                            data-showbuttons="left" 
-                                                            class="is-editable" <?php } ?>>
-                                                            <?php echo $data['RequestMsg']; ?> 
                                                         </span>
                                                     </td>
                                                     <th class="td-btn">

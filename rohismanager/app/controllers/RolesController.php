@@ -142,7 +142,7 @@ class RolesController extends SecureController{
 				}
 			}
 		}
-		$page_title = $this->view->page_title = "Add New Roles";
+		$page_title = $this->view->page_title = "Tambah Roles";
 		$this->render_view("roles/add.php");
 	}
 	/**

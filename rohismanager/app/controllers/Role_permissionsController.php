@@ -157,7 +157,7 @@ class Role_permissionsController extends SecureController{
 				}
 			}
 		}
-		$page_title = $this->view->page_title = "Add New Role Permissions";
+		$page_title = $this->view->page_title = "Tambah Role Permissions";
 		$this->render_view("role_permissions/add.php");
 	}
 	/**

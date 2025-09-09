@@ -16,7 +16,6 @@ class ACL
 	public static $role_pages = array(
 			'administrator' =>
 						array(
-							'absensi_kegiatan' => array('list','view','add','edit', 'editfield','delete','import_data'),
 							'app_logs' => array('list'),
 							'inventaris' => array('list','view','add','edit', 'editfield','delete','import_data'),
 							'jabatan' => array('list','view','add','edit', 'editfield','delete','import_data'),
@@ -30,9 +29,8 @@ class ACL
 		
 			'pengurus' =>
 						array(
-							'absensi_kegiatan' => array('list','add','edit', 'editfield','delete'),
 							'inventaris' => array('list','view','add','edit', 'editfield','delete','import_data'),
-							'jabatan' => array('list','view','add','edit', 'editfield','delete','import_data'),
+							'jabatan' => array('list','add','edit', 'editfield','delete','import_data'),
 							'kas' => array('list','view','add','edit', 'editfield','delete','import_data'),
 							'kegiatan' => array('list','view','add','edit', 'editfield','delete','import_data'),
 							'pengumuman' => array('list','view','add','edit', 'editfield','delete','import_data'),
@@ -43,12 +41,11 @@ class ACL
 		
 			'user' =>
 						array(
-							'absensi_kegiatan' => array('list','add'),
 							'inventaris' => array('list'),
 							'kas' => array('list'),
 							'kegiatan' => array('list'),
 							'pengumuman' => array('list'),
-							'user' => array('list','accountedit'),
+							'user' => array('list','view','userregister','accountedit','accountview','add','edit', 'editfield','delete'),
 							'dokumentasi' => array('list','view','list'),
 							'barang' => array('list','list')
 						)

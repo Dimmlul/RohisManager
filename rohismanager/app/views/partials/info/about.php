@@ -10,14 +10,14 @@
     </p>
 
     <div style="background: #eff6ff; padding: 18px 20px; border-left: 5px solid #072247; border-radius: 8px; font-style: italic; color: #072247;">
-      Dibuat penuh semangat oleh <strong>Fajri</strong> & <strong>Dimas</strong> sebagai kontribusi nyata untuk mendukung dakwah dan manajemen Rohis yang lebih profesional.
+      Dibuat penuh semangat oleh Fajri & Dimas sebagai kontribusi nyata untuk mendukung dakwah dan manajemen Rohis yang lebih profesional.
     </div>
   </div>
 
   <!-- Kanan: Ilustrasi Anak Islami -->
   <div style="flex: 1 1 300px; min-width: 260px; text-align: center;">
     <img src="https://img.freepik.com/vektoren-premium/cartoon-muslim-der-eid-al-fitr-feiert_51635-7098.jpg" alt="Anak Islami" style="max-width: 100%; height: auto; border-radius: 12px;" />
-    <p style="margin-top: 10px; font-size: 14px; color: #475569;">Fajri & Dimas</p>
+    <p style="margin-top: 10px; font-size: 14px; color: #475569;"></p>
   </div>
 
 </div>

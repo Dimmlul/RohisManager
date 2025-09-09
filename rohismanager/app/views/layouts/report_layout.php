@@ -285,7 +285,7 @@
 					<img width="30" height="30" src="<?php print_link("assets/images/logo.png") ?>" />
 				</td>
 				<td align="left" valign="middle">
-					Footer content goes here.
+					
 				</td>
 				<td align="right" valign="middle">
 					<?php echo  human_datetime(time()); ?>

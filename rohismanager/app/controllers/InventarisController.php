@@ -218,7 +218,7 @@ class InventarisController extends SecureController{
 				}
 			}
 		}
-		$page_title = $this->view->page_title = "Add New Inventaris";
+		$page_title = $this->view->page_title = "Tambah Inventaris";
 		$this->render_view("inventaris/add.php");
 	}
 	/**

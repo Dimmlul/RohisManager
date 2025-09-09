@@ -185,14 +185,13 @@ class DokumentasiController extends SecureController{
 			$tablename = $this->tablename;
 			$request = $this->request;
 			//fillable fields
-			$fields = $this->fields = array("nama_kegiatan","foto","deskripsi_dokumen","link","username","waktu_upload");
+			$fields = $this->fields = array("nama_kegiatan","foto","deskripsi_dokumen","link","username");
 			$postdata = $this->format_request_data($formdata);
 			$this->rules_array = array(
 				'nama_kegiatan' => 'required',
 				'foto' => 'required',
 				'link' => 'valid_url',
 				'username' => 'required',
-				'waktu_upload' => 'required',
 			);
 			$this->sanitize_array = array(
 				'nama_kegiatan' => 'sanitize_string',
@@ -200,7 +199,6 @@ class DokumentasiController extends SecureController{
 				'deskripsi_dokumen' => 'sanitize_string',
 				'link' => 'sanitize_string',
 				'username' => 'sanitize_string',
-				'waktu_upload' => 'sanitize_string',
 			);
 			$this->filter_vals = true; //set whether to remove empty fields
 			$modeldata = $this->modeldata = $this->validate_form($postdata);
@@ -221,7 +219,7 @@ class DokumentasiController extends SecureController{
 				}
 			}
 		}
-		$page_title = $this->view->page_title = "Add New Dokumentasi";
+		$page_title = $this->view->page_title = "Tambah Dokumentasi";
 		$this->render_view("dokumentasi/add.php");
 	}
 	/**

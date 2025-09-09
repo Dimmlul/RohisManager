@@ -55,7 +55,7 @@ $show_pagination = $this->show_pagination;
                             echo '  </div>';
                             echo '  <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">';
                                 echo '    <div style="flex: 1 1 300px; background-color: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">'; 
-                                    echo '      <h3 style="font-size: 1.7em; color: #072247; text-align: center;">Total Akhir Kas</h3>';
+                                    echo '      <h3 style="font-size: 1.7em; color: #072247; text-align: center;">Total Kas</h3>';
                                     echo '      <p style="font-size: 1.3em; color: #333; text-align: center;">Rp ' . number_format($total_kas, 0, ',', '.') . '</p>';
                                 echo '    </div>';
                             echo '  </div>';
@@ -185,11 +185,11 @@ $show_pagination = $this->show_pagination;
                                                 </th>
                                                 <?php } ?>
                                                 <th class="td-sno">#</th>
-                                                <th  class="td-jumlah_kas"> Jumlah Kas</th>
-                                                <th  class="td-jenis_kas"> Jenis Kas</th>
+                                                <th  class="td-jumlah_kas"> Jumlah</th>
+                                                <th  class="td-jenis_kas"> Jenis</th>
                                                 <th  class="td-deskripsi"> Deskripsi</th>
                                                 <th  class="td-username"> Ditambahkan oleh</th>
-                                                <th  class="td-tanggal"> Tanggal</th>
+                                                <th  class="td-tanggal"> Tanggal Ditambahkan</th>
                                                 <th class="td-btn"></th>
                                             </tr>
                                         </thead>
@@ -235,7 +235,7 @@ $show_pagination = $this->show_pagination;
                                                         <span <?php if($can_edit){ ?> data-pk="<?php echo $data['id_kas'] ?>" 
                                                             data-url="<?php print_link("kas/editfield/" . urlencode($data['id_kas'])); ?>" 
                                                             data-name="deskripsi" 
-                                                            data-title="Enter Deskripsi" 
+                                                            data-title="Masukan Deskripsi" 
                                                             data-placement="left" 
                                                             data-toggle="click" 
                                                             data-type="textarea" 

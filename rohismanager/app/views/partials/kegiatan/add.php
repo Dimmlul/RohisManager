@@ -62,7 +62,7 @@ $redirect_to = $this->redirect_to;
                                                 </div>
                                                 <div class="col-sm-8">
                                                     <div class="">
-                                                        <input id="ctrl-lokasi_kegiatan"  value="<?php  echo $this->set_field_value('lokasi_kegiatan',""); ?>" type="text" placeholder="Enter Lokasi Kegiatan"  required="" name="lokasi_kegiatan"  class="form-control " />
+                                                        <input id="ctrl-lokasi_kegiatan"  value="<?php  echo $this->set_field_value('lokasi_kegiatan',""); ?>" type="text" placeholder="Masukan Lokasi Kegiatan"  required="" name="lokasi_kegiatan"  class="form-control " />
                                                         </div>
                                                     </div>
                                                 </div>
@@ -74,7 +74,7 @@ $redirect_to = $this->redirect_to;
                                                     </div>
                                                     <div class="col-sm-8">
                                                         <div class="">
-                                                            <textarea placeholder="Enter Deskripsi Kegiatan" id="ctrl-deskripsi_kegiatan"  required="" rows="5" name="deskripsi_kegiatan" class=" form-control"><?php  echo $this->set_field_value('deskripsi_kegiatan',""); ?></textarea>
+                                                            <textarea placeholder="Masukan Deskripsi Kegiatan" id="ctrl-deskripsi_kegiatan"  required="" rows="5" name="deskripsi_kegiatan" class=" form-control"><?php  echo $this->set_field_value('deskripsi_kegiatan',""); ?></textarea>
                                                             <!--<div class="invalid-feedback animated bounceIn text-center">Please enter text</div>-->
                                                         </div>
                                                     </div>
@@ -87,8 +87,8 @@ $redirect_to = $this->redirect_to;
                                                     </div>
                                                     <div class="col-sm-8">
                                                         <div class="">
-                                                            <select required=""  id="ctrl-kategori_kegiatan" name="kategori_kegiatan"  placeholder="Select a value ..."    class="custom-select" >
-                                                                <option value="">Select a value ...</option>
+                                                            <select required=""  id="ctrl-kategori_kegiatan" name="kategori_kegiatan"  placeholder="Pilih..."    class="custom-select" >
+                                                                <option value="">Pilih...</option>
                                                                 <?php
                                                                 $kategori_kegiatan_options = Menu :: $kategori_kegiatan;
                                                                 if(!empty($kategori_kegiatan_options)){
@@ -116,7 +116,7 @@ $redirect_to = $this->redirect_to;
                                                     </div>
                                                     <div class="col-sm-8">
                                                         <div class="input-group">
-                                                            <input id="ctrl-tanggal_kegiatan" class="form-control datepicker  datepicker" required="" value="<?php  echo $this->set_field_value('tanggal_kegiatan',datetime_now()); ?>" type="datetime"  name="tanggal_kegiatan" placeholder="Enter Tanggal Kegiatan" data-enable-time="true" data-min-date="" data-max-date="" data-date-format="Y-m-d H:i:S" data-alt-format="Y-m-d H:i:s" data-inline="false" data-no-calendar="false" data-mode="single" /> 
+                                                            <input id="ctrl-tanggal_kegiatan" class="form-control datepicker  datepicker" required="" value="<?php  echo $this->set_field_value('tanggal_kegiatan',date('Y-m-d H:i')); ?>" type="datetime"  name="tanggal_kegiatan" placeholder="Masukan Tanggal Kegiatan" data-enable-time="true" data-min-date="" data-max-date="" data-date-format="Y-m-d H:i:S" data-alt-format="Y-m-d H:i" data-inline="false" data-no-calendar="false" data-mode="single" /> 
                                                                 <div class="input-group-append">
                                                                     <span class="input-group-text"><i class="fa fa-calendar"></i></span>
                                                                 </div>

@@ -193,7 +193,7 @@ class JabatanController extends SecureController{
 				}
 			}
 		}
-		$page_title = $this->view->page_title = "Add New Jabatan";
+		$page_title = $this->view->page_title = "Tambah Jabatan Baru";
 		$this->render_view("jabatan/add.php");
 	}
 	/**

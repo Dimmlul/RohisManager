@@ -38,7 +38,7 @@ $counter++;
                 data-pk="<?php echo $data['id_jabatan'] ?>" 
                 data-url="<?php print_link("jabatan/editfield/" . urlencode($data['id_jabatan'])); ?>" 
                 data-name="nama_jabatan" 
-                data-title="Enter Nama Jabatan" 
+                data-title="Masukan Nama Jabatan" 
                 data-placement="left" 
                 data-toggle="click" 
                 data-type="text" 

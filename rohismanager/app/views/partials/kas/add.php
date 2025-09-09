@@ -50,7 +50,7 @@ $redirect_to = $this->redirect_to;
                                             </div>
                                             <div class="col-sm-8">
                                                 <div class="">
-                                                    <input id="ctrl-jumlah_kas"  value="<?php  echo $this->set_field_value('jumlah_kas',random_num('Rp')); ?>" type="number" placeholder="Enter Jumlah Kas" step="1"  required="" name="jumlah_kas"  class="form-control " />
+                                                    <input id="ctrl-jumlah_kas"  value="<?php  echo $this->set_field_value('jumlah_kas',random_num('Rp')); ?>" type="number" placeholder="Masukan Jumlah Kas" step="1"  required="" name="jumlah_kas"  class="form-control " />
                                                     </div>
                                                     <small class="form-text">Rp</small>
                                                 </div>
@@ -91,7 +91,7 @@ $redirect_to = $this->redirect_to;
                                                     </div>
                                                     <div class="col-sm-8">
                                                         <div class="">
-                                                            <textarea placeholder="Enter Deskripsi" id="ctrl-deskripsi"  rows="5" name="deskripsi" class=" form-control"><?php  echo $this->set_field_value('deskripsi',""); ?></textarea>
+                                                            <textarea placeholder="Masukan Deskripsi" id="ctrl-deskripsi"  rows="5" name="deskripsi" class=" form-control"><?php  echo $this->set_field_value('deskripsi',""); ?></textarea>
                                                             <!--<div class="invalid-feedback animated bounceIn text-center">Please enter text</div>-->
                                                         </div>
                                                     </div>

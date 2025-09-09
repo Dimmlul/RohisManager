@@ -41,7 +41,7 @@ $redirect_to = $this->redirect_to;
                                         </div>
                                         <div class="col-sm-8">
                                             <div class="">
-                                                <input id="ctrl-role_id"  value="<?php  echo $data['role_id']; ?>" type="number" placeholder="Enter Role Id" step="1"  required="" name="role_id"  class="form-control " />
+                                                <input id="ctrl-role_id"  value="<?php  echo $data['role_id']; ?>" type="number" placeholder="Masukan Role Id" step="1"  required="" name="role_id"  class="form-control " />
                                                 </div>
                                             </div>
                                         </div>
@@ -53,7 +53,7 @@ $redirect_to = $this->redirect_to;
                                             </div>
                                             <div class="col-sm-8">
                                                 <div class="">
-                                                    <input id="ctrl-page_name"  value="<?php  echo $data['page_name']; ?>" type="text" placeholder="Enter Page Name"  required="" name="page_name"  class="form-control " />
+                                                    <input id="ctrl-page_name"  value="<?php  echo $data['page_name']; ?>" type="text" placeholder="Masukan Page Name"  required="" name="page_name"  class="form-control " />
                                                     </div>
                                                 </div>
                                             </div>
@@ -65,7 +65,7 @@ $redirect_to = $this->redirect_to;
                                                 </div>
                                                 <div class="col-sm-8">
                                                     <div class="">
-                                                        <input id="ctrl-action_name"  value="<?php  echo $data['action_name']; ?>" type="text" placeholder="Enter Action Name"  required="" name="action_name"  class="form-control " />
+                                                        <input id="ctrl-action_name"  value="<?php  echo $data['action_name']; ?>" type="text" placeholder="Masukan Action Name"  required="" name="action_name"  class="form-control " />
                                                         </div>
                                                     </div>
                                                 </div>
@@ -77,7 +77,7 @@ $redirect_to = $this->redirect_to;
                                                     </div>
                                                     <div class="col-sm-8">
                                                         <div class="">
-                                                            <input id="ctrl-id_jabatan"  value="<?php  echo $data['id_jabatan']; ?>" type="number" placeholder="Enter Id Jabatan" step="1"  required="" name="id_jabatan"  class="form-control " />
+                                                            <input id="ctrl-id_jabatan"  value="<?php  echo $data['id_jabatan']; ?>" type="number" placeholder="Masukan Id Jabatan" step="1"  required="" name="id_jabatan"  class="form-control " />
                                                             </div>
                                                         </div>
                                                     </div>
