@@ -1,6 +1,6 @@
 <?php
 /**
- * If error just remove and add again ig?, sometime it works sometime it doesnt works GG
+ * If there’s an error, just remove it and add it again, I guess? Sometimes it works, sometimes it doesn’t. GG.
  * GUMP - A fast, extensible PHP input validation class.
  *
  * @author      Sean Nieuwoudt (http://twitter.com/SeanNieuwoudt)
@@ -8,7 +8,7 @@
  * @copyright   Copyright (c) 2017 wixelhq.com
  *
  * @version     1.5
- */ 
+ */
 class GUMP
 {
     // Singleton instance of GUMP
